@@ -1,4 +1,4 @@
-# ![txtisalie](https://readme-typing-svg.demolab.com?font=Fira+Code&size=40&pause=1000&color=007ACC&width=400&lines=txtisalie)
+# ![txtisalie](https://capsule-render.vercel.app/api?type=transparent&fontColor=007ACC&text=txtisalie&height=60&fontSize=40)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=txtisalie&color=blue)
 
