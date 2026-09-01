@@ -16,5 +16,5 @@ I write scripts and develop tools primarily using Python and JavaScript. My main
 
 ## Contact Information
 
-* Discord: txtisalie
+
 * Email: [txtisalie@gmail.com](mailto:txtisalie@gmail.com)
